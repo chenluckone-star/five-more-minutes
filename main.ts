@@ -1,6 +1,6 @@
 import { writeFileSync } from "node:fs";
 
 const line =
-  "Five more minutes and I swear I'll get up, make coffee, and become the kind of person who doesn't negotiate with a clock at 6:47 a.m.";
+  "Five more minutes — then I swear I'll rise, make coffee, and stop negotiating my entire future with a clock that has never once shown mercy.";
 
 writeFileSync("/output/entry.txt", line);
